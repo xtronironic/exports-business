@@ -3,8 +3,8 @@
 ========================================= */
 :root {
     --bg-color: #0BDA51;
-    --text-color: #FFFFFF;
-    --border-color: #FFFFFF;
+    --text-color: #000000;
+    --border-color: #000000;
     --accent-color: #222222;
     --font-main: 'Inter', Helvetica, Arial, sans-serif;
     --border-width: 2px;
