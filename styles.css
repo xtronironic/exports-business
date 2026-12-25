@@ -1,3 +1,4 @@
+```css
 /* =========================================
    VARIABLES & RESET
 ========================================= */
@@ -10,7 +11,7 @@
     --border-width: 2px;
 }
 
-* {
+- {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -125,8 +126,7 @@ p {
 .nav-links a {
     position: relative;
     z-index: 2;
-    color: #FFFFFF;
-    mix-blend-mode: difference;
+    color: #000000;
 }
 
 .logo {
@@ -178,7 +178,7 @@ p {
     font-weight: 700;
     max-width: 800px;
     margin-bottom: 4rem;
-    color: #ccc;
+    color: #000000;
 }
 
 .cta-btn {
@@ -302,7 +302,7 @@ p {
 .spec-label {
     font-size: 0.875rem;
     font-weight: 900;
-    color: #999;
+    color: #000000;
     margin-bottom: 0.5rem;
 }
 
@@ -361,7 +361,7 @@ p {
     font-size: 1.5rem;
     font-weight: 900;
     margin-bottom: 2rem;
-    color: #999;
+    color: #000000;
 }
 
 .step-title {
@@ -598,3 +598,5 @@ p {
         grid-template-columns: 1fr;
     }
 }
+
+```
